@@ -1,0 +1,9 @@
+cmake
+wheel
+face_recognition
+opencv-python-headless
+fastapi
+uvicorn
+pillow
+pandas
+numpy
