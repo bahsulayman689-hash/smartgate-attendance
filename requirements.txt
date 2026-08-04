@@ -1,6 +1,6 @@
 dlib-bin
-face_recognition
-opencv-python
+--no-deps face_recognition
+opencv-python-headless
 fastapi
 uvicorn
 pillow
