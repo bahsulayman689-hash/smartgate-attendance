@@ -1,7 +1,7 @@
 cmake
 wheel
 face_recognition
-opencv-python-headless
+opencv-python
 fastapi
 uvicorn
 pillow
